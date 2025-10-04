@@ -1,0 +1,124 @@
+// ignore_for_file: depend_on_referenced_packages
+
+import 'package:flutter/material.dart';
+import 'package:home_ease/core/routing/routes.dart';
+import 'package:home_ease/features/Profile/ui/Profile_screen.dart';
+import 'package:home_ease/features/add_address/ui/add_address_screen.dart';
+import 'package:home_ease/features/categorie/ui/categories_scraan.dart';
+import 'package:home_ease/features/company/ui/company_screen.dart';
+
+import 'package:home_ease/features/home/ui/home_screen.dart';
+import 'package:home_ease/features/profile/ui/edit_profile_screen.dart';
+import 'package:home_ease/features/auth/forgetpassword/ui/forget_password_screen.dart';
+
+import 'package:home_ease/features/home_layout/ui/home_layout_scraan.dart';
+import 'package:home_ease/features/hourlycleaning/ui/hourly_cleaning_screen.dart';
+import 'package:home_ease/features/mywallet/ui/my_wallet_screen.dart';
+import 'package:home_ease/features/auth/login/ui/login_screen.dart';
+import 'package:home_ease/features/notification/ui/notification_screen.dart';
+
+import 'package:home_ease/features/payment/ui/payment_screen.dart';
+import 'package:home_ease/features/auth/register/ui/register_screen.dart';
+import 'package:home_ease/features/resetpassword/ui/reset_password_screen.dart';
+import 'package:home_ease/features/select_address/ui/select_address_screen.dart';
+
+
+class AppRouter {
+  AppRouter();
+
+  Route<dynamic> generateRoute(RouteSettings settings) {
+    // ignore: non_constant_identifier_names
+
+    switch (settings.name) {
+      case Routes.homeScreen:
+        return MaterialPageRoute(
+          builder: (context) => const HomeScreen(),
+        );
+
+  
+  
+
+      case Routes.loginScreen:
+        return MaterialPageRoute(
+          builder: (context) => const LoginScreen(),
+        );
+      case Routes.registerScreen:
+        return MaterialPageRoute(
+          builder: (context) => const RegisterScreen(),
+        );
+
+      case Routes.resetPasswordScreen:
+        return MaterialPageRoute(
+          builder: (context) => const ResetPasswordScreen(),
+        );
+
+      case Routes.notificationScreen:
+        return MaterialPageRoute(
+          builder: (context) => const NotificationScreen(),
+        );
+      case Routes.paymentScreenScreen:
+        return MaterialPageRoute(
+          builder: (context) => const PaymentScreen(),
+        );
+
+      case Routes.selectAddressScreen:
+        return MaterialPageRoute(
+          builder: (context) => const SelectAddress(),
+        );
+      case Routes.addAddressScreen:
+        return MaterialPageRoute(
+          builder: (context) => const AddAddressScreen(),
+        );
+      case Routes.hourlyCleanScreen:
+        return MaterialPageRoute(
+          builder: (context) => const HourlyCleaningScreen(),
+        );
+
+      case Routes.companyscreen:
+        return MaterialPageRoute(
+          builder: (context) => const CompanyScreen(),
+        );
+      case Routes.mywalletscreen:
+        return MaterialPageRoute(
+          builder: (context) => const MyWalletScreen(),
+        );
+
+  
+
+  
+
+      case Routes.forgetPasswordScreen:
+        return MaterialPageRoute(
+          builder: (context) => const ForgetPasswordScreen(),
+        );
+      case Routes.profileScreen:
+        return MaterialPageRoute(
+          builder: (context) => const ProfileScreen(),
+        );
+
+      case Routes.editProfileScreen:
+        return MaterialPageRoute(
+          builder: (context) => const EditProfileScreen(),
+        );
+      case Routes.categoriesScreen:
+        return MaterialPageRoute(
+          builder: (context) => const CategoriesScreen(),
+        );
+
+ 
+      case Routes.homeLayout:
+        return MaterialPageRoute(
+          builder: (context) => const HomeLayoutScreen(),
+        );
+
+      default:
+        return MaterialPageRoute(
+          builder: (_) => Scaffold(
+            body: Center(
+              child: Text('No route defined for ${settings.name}'),
+            ),
+          ),
+        );
+    }
+  }
+}
